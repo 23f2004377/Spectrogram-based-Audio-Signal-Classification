@@ -1,7 +1,6 @@
 # Music Genre Classification using Deep Learning
 
 **Name:** Arshiya
-**Student ID:** 23f2004377
 
 ## Project Overview
 
